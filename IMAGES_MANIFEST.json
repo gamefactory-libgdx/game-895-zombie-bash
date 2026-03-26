@@ -1,0 +1,19 @@
+{
+  "generated": [
+    "icon_512.png",
+    "ui/graveyard_select.png",
+    "ui/village.png",
+    "ui/mansion.png",
+    "ui/crypt.png",
+    "ui/game_over.png",
+    "ui/leaderboard.png",
+    "ui/boss_guide.png",
+    "ui/settings.png",
+    "ui/tutorial.png",
+    "feature_banner.png"
+  ],
+  "failed": [
+    "ui/main_menu.png"
+  ],
+  "total_tokens": 24980
+}
