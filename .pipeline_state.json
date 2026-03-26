@@ -1,0 +1,33 @@
+{
+  "title": "Zombie Bash",
+  "orientation": "portrait",
+  "genre": "reaction-tap",
+  "mechanic": "tap",
+  "description": "Zombies claw up from graveyard holes \u2014 tap to smash them with a shovel. Friendly ghosts also pop up \u2014 tapping them loses a life. Three graveyards: Village Cemetery, Haunted Mansion Grounds, Ancient Crypt. Rounds get denser and faster. Special boss zombie needs 3 hits.",
+  "screens": [
+    "MainMenuScreen",
+    "GraveyardSelectScreen",
+    "VillageScreen",
+    "MansionScreen",
+    "CryptScreen",
+    "GameOverScreen",
+    "LeaderboardScreen",
+    "BossGuideScreen",
+    "SettingsScreen",
+    "TutorialScreen"
+  ],
+  "slug": "zombie-bash",
+  "archetype": "whack-a-mole",
+  "buttonStyle": "pixel",
+  "font1": "Skeleboom.ttf",
+  "font2": "Iomanoid.otf",
+  "colors": {
+    "primary": "#66BB6A",
+    "accent": "#EF5350",
+    "bg": "#1B1B1B",
+    "text": "#FFFFFF"
+  },
+  "gameId": "game-895-zombie-bash",
+  "gamePath": "/home/kaliuzhnyi/asocity/projects/game-895-zombie-bash",
+  "packageName": "com.zombiebash000895.app2233"
+}
